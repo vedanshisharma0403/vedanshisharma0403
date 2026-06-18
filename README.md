@@ -30,15 +30,15 @@
 ## 🚀 About Me
 
 ```yaml
-name: "Your Name"
+name: "Vedanshi Sharma"
 role: "Software Engineer"
-location: "Your City, Country"
+location: "jhansi, India"
 focus: ["Web Dev", "Open Source", "AI/ML"]
 currently_learning: "Rust 🦀"
 fun_fact: "I debug with print statements and I'm not ashamed"
 ```
 
-- 🔭 Currently working on **[Project Name](#)**
+- 🔭 Currently working on **[ai powered portfolio builder](#)**
 - 🌱 Learning **Rust / Go / whatever's next**
 - 👯 Looking to collaborate on **open-source projects**
 - 💬 Ask me about **JavaScript, Python, React, System Design**
