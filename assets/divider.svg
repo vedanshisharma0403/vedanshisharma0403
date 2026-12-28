@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 44" width="800" height="44" role="img" aria-label="Botanical divider">
+  <defs>
+    <linearGradient id="ruleLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B5838D" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#B5838D" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#6B2737" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="ruleRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6B2737" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#B5838D" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B5838D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hairline rules -->
+  <line x1="20" y1="22" x2="342" y2="22" stroke="url(#ruleLeft)" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="458" y1="22" x2="780" y2="22" stroke="url(#ruleRight)" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Small side sparkles -->
+  <path d="M320 22 L323 19 L326 22 L323 25 Z" fill="#D8B4C2"/>
+  <path d="M474 22 L477 19 L480 22 L477 25 Z" fill="#D8B4C2"/>
+
+  <!-- Left botanical sprig (forest green + moss) -->
+  <path d="M392 22 C378 22, 366 18, 354 22" fill="none" stroke="#3E6B55" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M376 20 C373 11, 364 10, 360 15 C366 18, 372 19, 376 20 Z" fill="#2D4F3E"/>
+  <path d="M376 21 C372 29, 363 31, 359 26 C365 24, 371 22, 376 21 Z" fill="#3E6B55"/>
+  <path d="M364 21 C359 17, 352 17, 348 21 C353 23, 359 23, 364 21 Z" fill="#8BA88E"/>
+
+  <!-- Right botanical sprig (forest green + moss) -->
+  <path d="M408 22 C422 22, 434 18, 446 22" fill="none" stroke="#3E6B55" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M424 20 C427 11, 436 10, 440 15 C434 18, 428 19, 424 20 Z" fill="#2D4F3E"/>
+  <path d="M424 21 C428 29, 437 31, 441 26 C435 24, 429 22, 424 21 Z" fill="#3E6B55"/>
+  <path d="M436 21 C441 17, 448 17, 452 21 C447 23, 441 23, 436 21 Z" fill="#8BA88E"/>
+
+  <!-- Tiny mauve buds -->
+  <circle cx="384" cy="14" r="3" fill="#B5838D"/>
+  <circle cx="416" cy="14" r="3" fill="#B5838D"/>
+  <circle cx="384" cy="30" r="2.4" fill="#D8B4C2"/>
+  <circle cx="416" cy="30" r="2.4" fill="#D8B4C2"/>
+
+  <!-- Center burgundy blossom -->
+  <g transform="translate(400,22)">
+    <circle cx="0" cy="-6" r="4.2" fill="#8C3B4E"/>
+    <circle cx="5.7" cy="-1.9" r="4.2" fill="#8C3B4E"/>
+    <circle cx="3.5" cy="4.9" r="4.2" fill="#6B2737"/>
+    <circle cx="-3.5" cy="4.9" r="4.2" fill="#6B2737"/>
+    <circle cx="-5.7" cy="-1.9" r="4.2" fill="#8C3B4E"/>
+    <circle cx="0" cy="0" r="3.4" fill="#FAF3F0"/>
+    <circle cx="0" cy="0" r="1.6" fill="#D8B4C2"/>
+  </g>
+</svg>

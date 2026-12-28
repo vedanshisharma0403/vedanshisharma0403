@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 28" width="800" height="28" role="img" aria-label="Decorative wave ribbon">
+  <defs>
+    <linearGradient id="ribbonForest" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2D4F3E" stop-opacity="0.1"/>
+      <stop offset="25%" stop-color="#2D4F3E" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#6B2737" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#B5838D" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#2D4F3E" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="ribbonMauve" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D8B4C2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#B5838D" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D8B4C2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 16 Q100 4 200 16 T400 16 T600 16 T800 16" fill="none" stroke="url(#ribbonMauve)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M0 14 Q100 24 200 14 T400 14 T600 14 T800 14" fill="none" stroke="url(#ribbonForest)" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="200" cy="14" r="3" fill="#6B2737"/>
+  <circle cx="400" cy="14" r="3.6" fill="#2D4F3E"/>
+  <circle cx="600" cy="14" r="3" fill="#B5838D"/>
+</svg>
